@@ -1,4 +1,4 @@
 interface:
   display_name: "Photo to Watercolor Card"
   short_description: "Turn real portraits into print-ready watercolor cards"
-  default_prompt: "Use $photo-to-watercolor-card to turn my real photo into a recognizable watercolor greeting card and prepare the print files."
+  default_prompt: "Use $photo-to-watercolor-card to create a complete recognizable watercolor greeting-card cover from my real photo in one unified generation, then prepare the print files."
